@@ -1,0 +1,10 @@
+/build/
+/obj/
+/bin/Debug/
+*.dat
+*.dat.tmp
+*.depend
+*.layout
+*.o
+*.log
+startup-error.txt

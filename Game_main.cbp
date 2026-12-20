@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="Game_main" />
+		<Option pch_mode="2" />
+		<Option compiler="msys2_ucrt64_gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/Game_main" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="0" />
+				<Option compiler="msys2_ucrt64_gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/Game_main" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="0" />
+				<Option compiler="msys2_ucrt64_gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add option="-std=gnu++17" />
+			<Add option="-fexceptions" />
+		</Compiler>
+		<Linker>
+			<Add library="liballegro_audio.dll.a" />
+			<Add library="liballegro_ttf.dll.a" />
+			<Add library="liballegro_font.dll.a" />
+			<Add library="liballegro_image.dll.a" />
+			<Add library="liballegro_primitives.dll.a" />
+			<Add library="liballegro_main.dll.a" />
+			<Add library="liballegro.dll.a" />
+			<Add library="libmfreadwrite.a" />
+			<Add library="libmfplat.a" />
+			<Add library="libmfuuid.a" />
+			<Add library="libole32.a" />
+		</Linker>
+		<Unit filename="main.cpp" />
+		<Unit filename="world.hpp" />
+		<Unit filename="equipment.hpp" />
+		<Unit filename="battle.hpp" />
+		<Unit filename="canvas.hpp" />
+		<Unit filename="terrain.hpp" />
+		<Unit filename="fighters.hpp" />
+		<Unit filename="game.hpp" />
+		<Unit filename="heroes.hpp" />
+		<Unit filename="audio.hpp" />
+		<Unit filename="mp3.hpp" />
+		<Unit filename="scenes.hpp" />
+		<Unit filename="journal.hpp" />
+		<Unit filename="lobby.hpp" />
+		<Unit filename="wordmark.hpp" />
+		<Unit filename="manual.hpp" />
+		<Unit filename="expedition.hpp" />
+		<Unit filename="journey.hpp" />
+		<Unit filename="room_art.hpp" />
+		<Unit filename="assets/weapons.tsv" />
+		<Extensions />
+	</Project>
+</CodeBlocks_project_file>
